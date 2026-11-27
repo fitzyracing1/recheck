@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.fitzyracing1/recheck",
+  "description": "Re-fetch AI source URLs live and verify quoted claims still appear on the page.",
+  "repository": {
+    "url": "https://github.com/fitzyracing1/recheck",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "recheck-ai",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

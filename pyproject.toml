@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "recheck-ai"
-version = "0.1.0"
+version = "0.1.1"
 description = "Re-fetch AI source URLs live and verify quoted claims still appear on the page."
 readme = "README.md"
 license = "MIT"

@@ -1,5 +1,7 @@
 # recheck
 
+<!-- mcp-name: io.github.fitzyracing1/recheck -->
+
 Re-fetch every URL an AI looked at and check that the quotes in its answer still appear on the live page.
 
 Built after stale cached copies of a changelog produced bad drafts: the model quoted a page that had already changed (or a cached snapshot that no longer matched production). `recheck` is meant to be called *while an answer is still being written* so those misses get flagged before anyone ships the draft.

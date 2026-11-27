@@ -1,11 +1,10 @@
 name: Publish to PyPI
 
+# Manual only. Trusted publishing is not configured yet, so tag and
+# release triggers would start a failing run. Use workflow_dispatch
+# after a pending publisher is added on pypi.org.
 on:
-  release:
-    types: [published]
-  push:
-    tags:
-      - "v*"
+  workflow_dispatch:
 
 permissions:
   contents: read

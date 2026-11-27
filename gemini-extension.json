@@ -1,0 +1,11 @@
+{
+  "name": "recheck",
+  "version": "0.1.1",
+  "description": "Re-fetch AI source URLs live and verify quoted claims still appear on the page.",
+  "mcpServers": {
+    "recheck": {
+      "command": "uvx",
+      "args": ["--from", "recheck-ai", "recheck-mcp"]
+    }
+  }
+}
