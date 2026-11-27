@@ -7,13 +7,15 @@ Built after stale cached copies of a changelog produced bad drafts: the model qu
 ## 30-second example
 
 ```bash
-pip install recheck
-# or, from a clone: pip install -e ".[dev]"
+pip install recheck-ai
+# or: pip install git+https://github.com/fitzyracing1/recheck
 
 recheck https://fitzyracing1.github.io/x-algorithm-changelog/ \
   --quote 'VideoOpenWeight' \
   --quote 'this-quote-is-definitely-not-here-xyz'
 ```
+
+The PyPI package is named `recheck-ai` because the name `recheck` is already taken. The commands remain `recheck` and `recheck-mcp`.
 
 You should see the first quote marked found (`✓`, exact or compact, score `1.00`) and the second marked missing (`✗`). Exit status is `1` whenever any source failed or any quote was not found; pass `--json` for a machine-readable report.
 
